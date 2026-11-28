@@ -2,7 +2,7 @@
     "name": "QNDW-002C Shelly Wave Door/Window",
     "type": "Ouverture",
     "comlink": "",
-    "remark": "",
+    "remark": "La propriete 'Access Control-Door state (simple)' n'est pas fiable sur ce module : zwavejs-ui publie quasi simultanement 'Door state (simple)' et 'Door state' avec la meme valeur, et plugin-mqtt2 ne conserve que le dernier message des deux (comportement connu, cf. forum communaute Jeedom). La commande Porte utilise donc 'Access Control-Door state', qui se met a jour de facon fiable, avec un calcul adapte a son encodage reel (5632 = ouvert normal, 5633 = ouvert incline, 23 = ferme) au lieu du calcul standard du plugin (#value#==22) qui ne correspond pas a ces valeurs.",
     "versions": {
         "256": [
             "129"
@@ -12,7 +12,6 @@
         "battery_type": "CR2032"
     },
     "properties": {
-        "Opening": {},
         "Luminance": {},
         "Direction": {},
         "Battery": {},
@@ -21,15 +20,15 @@
     },
     "commands": [
         {
-            "name": "Porte (simple)",
+            "name": "Porte",
             "type": "info",
-            "isVisible": 0,
+            "isVisible": 1,
             "isHistorized": 1,
             "configuration": {
                 "class": 113,
                 "endpoint": 0,
-                "property": "Access Control-Door state (simple)",
-                "calculValueOffset": "#value#==22"
+                "property": "Access Control-Door state",
+                "calculValueOffset": "#value#!=23"
             },
             "subtype": "binary",
             "display": {
