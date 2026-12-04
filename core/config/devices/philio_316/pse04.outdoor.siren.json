@@ -4,6 +4,9 @@
     "comlink": "",
     "remark": "",
     "imglink": "philio.pse04",
+    "configuration": {
+        "battery_type": "4x1.5V AA"
+    },
     "versions": {
         "4": [
             "132"
