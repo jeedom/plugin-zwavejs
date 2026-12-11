@@ -1,0 +1,28 @@
+{
+    "name": "Water Sensor 8 (ZWA056)",
+    "type": "Fuite",
+    "comlink": "",
+    "remark": "",
+    "imglink": "aeotec.zwa056",
+    "configuration": {
+        "battery_type": "1x3V ER14250"
+    },
+    "versions": {
+        "2": [
+            "56"
+        ],
+        "258": [
+            "56"
+        ],
+        "514": [
+            "56"
+        ]
+    },
+    "properties": {
+        "Flood": {},
+        "Temperature": {},
+        "Humidity": {},
+        "Tamper": {},
+        "Battery": {}
+    }
+}
