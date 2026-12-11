@@ -1,4 +1,5 @@
 {
+    " (fiable)": " (zuverlässig)",
     " dans le dossier ": " im Ordner ",
     " du core pour migrer rapidement et facilement vos équipements existants sur le nouveau plugin.": " vom Core, um Ihre bestehenden Geräte schnell und einfach auf das neue Plugin umzustellen.",
     " par défaut)*.": " (Standard)*.",
@@ -205,6 +206,7 @@
     "Correction de la configuration *Fibaro FGCD001* (ajout du firmware 4098)": "Korrektur der Konfiguration des *Fibaro FGCD001* (Hinzufügen der Firmware 4098)",
     "Correction de la configuration *Kaipule PIR Ceiling Sensor* (propriétés Motion et Tamper de Z-Wave JS à la place de l'ancienne syntaxe OpenZWave)": "Korrektur der Konfiguration des *Kaipule PIR Ceiling Sensor* (Eigenschaften „Motion“ und „Tamper“ von Z-Wave JS anstelle der alten OpenZWave-Syntax)",
     "Correction de la configuration *Nice IBT4ZWAVE* (fichier invalide non chargé, type Portail)": "Korrektur der Konfiguration *Nice IBT4ZWAVE* (ungültige Datei nicht geladen, Typ „Portal“)",
+    "Correction de la configuration *Shelly Qubino Wave Door/Window (QNDW-002C)* : commande Porte basée sur ": "Korrektur der Konfiguration *Shelly Qubino Wave Door/Window (QNDW-002C)*: Türsteuerung basierend auf ",
     "Correction de la configuration *Shelly Qubino Wave Shutter* (ajout du productId 131)": "Korrektur der Konfiguration des *Shelly Qubino Wave Shutter* (Hinzufügen der productId 131)",
     "Correction de la mise à jour *OTA* d'un firmware de module suite à un changement ZwaveJSUI": "Korrektur des *OTA*-Firmware-Updates für ein Modul nach einer Änderung an ZwaveJSUI",
     "Correction de la méthode d'installation des dépendances": "Korrigieren Sie die Abhängigkeitsinstallationsmethode",
