@@ -574,7 +574,7 @@ class zwavejs extends eqLogic {
 				}
 			} else if ($key == 'getNodes') {
 				$value['result'] = array_filter($value['result'], function ($node) {
-					return $node['id'] != 255;
+					return $node['id'] != 255 && $node['id'] != 4095;
 				});
 				if ($value['origin']['type'] == 'sync') {
 					self::syncNodes($value['result']);
