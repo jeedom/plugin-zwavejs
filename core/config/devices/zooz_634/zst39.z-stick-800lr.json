@@ -1,0 +1,13 @@
+{
+    "name": "800 Series Long Range USB Stick (ZST39)",
+    "type": "Contrôleur",
+    "remark": "",
+    "versions": {
+        "4": [
+            "1552"
+        ]
+    },
+    "properties": {
+        "Controller": {}
+    }
+}
