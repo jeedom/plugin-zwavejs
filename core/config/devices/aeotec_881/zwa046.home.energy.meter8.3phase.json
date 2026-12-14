@@ -1,0 +1,508 @@
+{
+    "name": "Home Energy Meter 8 - Triphasé (ZWA046)",
+    "type": "Consommation",
+    "comlink": "",
+    "remark": "Total = somme des pinces, Net = consommation/injection réseau",
+    "versions": {
+        "3": [
+            "46",
+            "52"
+        ]
+    },
+    "properties": {
+        "Indicator": {}
+    },
+    "commands": [
+        {
+            "name": "Total Puissance",
+            "type": "info",
+            "isVisible": 1,
+            "isHistorized": 1,
+            "configuration": {
+                "class": 50,
+                "endpoint": 7,
+                "property": "value-66049"
+            },
+            "subtype": "numeric",
+            "unite": "W",
+            "display": {
+                "generic_type": "POWER"
+            }
+        },
+        {
+            "name": "Total Consommation",
+            "type": "info",
+            "isVisible": 1,
+            "isHistorized": 0,
+            "configuration": {
+                "class": 50,
+                "endpoint": 7,
+                "property": "value-65537"
+            },
+            "subtype": "numeric",
+            "unite": "kWh",
+            "display": {
+                "generic_type": "CONSUMPTION"
+            },
+            "template": {
+                "dashboard": "tile"
+            }
+        },
+        {
+            "name": "Total Tension",
+            "type": "info",
+            "isVisible": 0,
+            "isHistorized": 0,
+            "configuration": {
+                "class": 50,
+                "endpoint": 7,
+                "property": "value-66561"
+            },
+            "subtype": "numeric",
+            "unite": "V"
+        },
+        {
+            "name": "Total Courant",
+            "type": "info",
+            "isVisible": 0,
+            "isHistorized": 0,
+            "configuration": {
+                "class": 50,
+                "endpoint": 7,
+                "property": "value-66817"
+            },
+            "subtype": "numeric",
+            "unite": "A"
+        },
+        {
+            "name": "Total Facteur de puissance",
+            "type": "info",
+            "isVisible": 0,
+            "isHistorized": 0,
+            "configuration": {
+                "class": 50,
+                "endpoint": 7,
+                "property": "value-67073"
+            },
+            "subtype": "numeric",
+            "unite": ""
+        },
+        {
+            "name": "Total Puissance produite",
+            "type": "info",
+            "isVisible": 1,
+            "isHistorized": 1,
+            "configuration": {
+                "class": 50,
+                "endpoint": 8,
+                "property": "value-66050"
+            },
+            "subtype": "numeric",
+            "unite": "W",
+            "display": {
+                "generic_type": "POWER"
+            }
+        },
+        {
+            "name": "Total Energie produite",
+            "type": "info",
+            "isVisible": 1,
+            "isHistorized": 0,
+            "configuration": {
+                "class": 50,
+                "endpoint": 8,
+                "property": "value-65538"
+            },
+            "subtype": "numeric",
+            "unite": "kWh",
+            "template": {
+                "dashboard": "tile"
+            }
+        },
+        {
+            "name": "Net Puissance consommée",
+            "type": "info",
+            "isVisible": 1,
+            "isHistorized": 1,
+            "configuration": {
+                "class": 50,
+                "endpoint": 9,
+                "property": "value-66049"
+            },
+            "subtype": "numeric",
+            "unite": "W",
+            "display": {
+                "generic_type": "POWER"
+            }
+        },
+        {
+            "name": "Net Consommation",
+            "type": "info",
+            "isVisible": 1,
+            "isHistorized": 0,
+            "configuration": {
+                "class": 50,
+                "endpoint": 9,
+                "property": "value-65537"
+            },
+            "subtype": "numeric",
+            "unite": "kWh",
+            "display": {
+                "generic_type": "CONSUMPTION"
+            },
+            "template": {
+                "dashboard": "tile"
+            }
+        },
+        {
+            "name": "Net Puissance injectée",
+            "type": "info",
+            "isVisible": 1,
+            "isHistorized": 1,
+            "configuration": {
+                "class": 50,
+                "endpoint": 10,
+                "property": "value-66050"
+            },
+            "subtype": "numeric",
+            "unite": "W",
+            "display": {
+                "generic_type": "POWER"
+            }
+        },
+        {
+            "name": "Net Energie injectée",
+            "type": "info",
+            "isVisible": 1,
+            "isHistorized": 0,
+            "configuration": {
+                "class": 50,
+                "endpoint": 10,
+                "property": "value-65538"
+            },
+            "subtype": "numeric",
+            "unite": "kWh",
+            "template": {
+                "dashboard": "tile"
+            }
+        },
+        {
+            "name": "Pince 1 Puissance",
+            "type": "info",
+            "isVisible": 1,
+            "isHistorized": 1,
+            "configuration": {
+                "class": 50,
+                "endpoint": 1,
+                "property": "value-66049"
+            },
+            "subtype": "numeric",
+            "unite": "W",
+            "display": {
+                "generic_type": "POWER"
+            }
+        },
+        {
+            "name": "Pince 1 Consommation",
+            "type": "info",
+            "isVisible": 1,
+            "isHistorized": 0,
+            "configuration": {
+                "class": 50,
+                "endpoint": 1,
+                "property": "value-65537"
+            },
+            "subtype": "numeric",
+            "unite": "kWh",
+            "display": {
+                "generic_type": "CONSUMPTION"
+            },
+            "template": {
+                "dashboard": "tile"
+            }
+        },
+        {
+            "name": "Pince 1 Tension",
+            "type": "info",
+            "isVisible": 0,
+            "isHistorized": 0,
+            "configuration": {
+                "class": 50,
+                "endpoint": 1,
+                "property": "value-66561"
+            },
+            "subtype": "numeric",
+            "unite": "V"
+        },
+        {
+            "name": "Pince 1 Courant",
+            "type": "info",
+            "isVisible": 0,
+            "isHistorized": 0,
+            "configuration": {
+                "class": 50,
+                "endpoint": 1,
+                "property": "value-66817"
+            },
+            "subtype": "numeric",
+            "unite": "A"
+        },
+        {
+            "name": "Pince 1 Facteur de puissance",
+            "type": "info",
+            "isVisible": 0,
+            "isHistorized": 0,
+            "configuration": {
+                "class": 50,
+                "endpoint": 1,
+                "property": "value-67073"
+            },
+            "subtype": "numeric",
+            "unite": ""
+        },
+        {
+            "name": "Pince 1 Puissance produite",
+            "type": "info",
+            "isVisible": 1,
+            "isHistorized": 1,
+            "configuration": {
+                "class": 50,
+                "endpoint": 2,
+                "property": "value-66050"
+            },
+            "subtype": "numeric",
+            "unite": "W",
+            "display": {
+                "generic_type": "POWER"
+            }
+        },
+        {
+            "name": "Pince 1 Energie produite",
+            "type": "info",
+            "isVisible": 1,
+            "isHistorized": 0,
+            "configuration": {
+                "class": 50,
+                "endpoint": 2,
+                "property": "value-65538"
+            },
+            "subtype": "numeric",
+            "unite": "kWh",
+            "template": {
+                "dashboard": "tile"
+            }
+        },
+        {
+            "name": "Pince 2 Puissance",
+            "type": "info",
+            "isVisible": 1,
+            "isHistorized": 1,
+            "configuration": {
+                "class": 50,
+                "endpoint": 3,
+                "property": "value-66049"
+            },
+            "subtype": "numeric",
+            "unite": "W",
+            "display": {
+                "generic_type": "POWER"
+            }
+        },
+        {
+            "name": "Pince 2 Consommation",
+            "type": "info",
+            "isVisible": 1,
+            "isHistorized": 0,
+            "configuration": {
+                "class": 50,
+                "endpoint": 3,
+                "property": "value-65537"
+            },
+            "subtype": "numeric",
+            "unite": "kWh",
+            "display": {
+                "generic_type": "CONSUMPTION"
+            },
+            "template": {
+                "dashboard": "tile"
+            }
+        },
+        {
+            "name": "Pince 2 Tension",
+            "type": "info",
+            "isVisible": 0,
+            "isHistorized": 0,
+            "configuration": {
+                "class": 50,
+                "endpoint": 3,
+                "property": "value-66561"
+            },
+            "subtype": "numeric",
+            "unite": "V"
+        },
+        {
+            "name": "Pince 2 Courant",
+            "type": "info",
+            "isVisible": 0,
+            "isHistorized": 0,
+            "configuration": {
+                "class": 50,
+                "endpoint": 3,
+                "property": "value-66817"
+            },
+            "subtype": "numeric",
+            "unite": "A"
+        },
+        {
+            "name": "Pince 2 Facteur de puissance",
+            "type": "info",
+            "isVisible": 0,
+            "isHistorized": 0,
+            "configuration": {
+                "class": 50,
+                "endpoint": 3,
+                "property": "value-67073"
+            },
+            "subtype": "numeric",
+            "unite": ""
+        },
+        {
+            "name": "Pince 2 Puissance produite",
+            "type": "info",
+            "isVisible": 1,
+            "isHistorized": 1,
+            "configuration": {
+                "class": 50,
+                "endpoint": 4,
+                "property": "value-66050"
+            },
+            "subtype": "numeric",
+            "unite": "W",
+            "display": {
+                "generic_type": "POWER"
+            }
+        },
+        {
+            "name": "Pince 2 Energie produite",
+            "type": "info",
+            "isVisible": 1,
+            "isHistorized": 0,
+            "configuration": {
+                "class": 50,
+                "endpoint": 4,
+                "property": "value-65538"
+            },
+            "subtype": "numeric",
+            "unite": "kWh",
+            "template": {
+                "dashboard": "tile"
+            }
+        },
+        {
+            "name": "Pince 3 Puissance",
+            "type": "info",
+            "isVisible": 1,
+            "isHistorized": 1,
+            "configuration": {
+                "class": 50,
+                "endpoint": 5,
+                "property": "value-66049"
+            },
+            "subtype": "numeric",
+            "unite": "W",
+            "display": {
+                "generic_type": "POWER"
+            }
+        },
+        {
+            "name": "Pince 3 Consommation",
+            "type": "info",
+            "isVisible": 1,
+            "isHistorized": 0,
+            "configuration": {
+                "class": 50,
+                "endpoint": 5,
+                "property": "value-65537"
+            },
+            "subtype": "numeric",
+            "unite": "kWh",
+            "display": {
+                "generic_type": "CONSUMPTION"
+            },
+            "template": {
+                "dashboard": "tile"
+            }
+        },
+        {
+            "name": "Pince 3 Tension",
+            "type": "info",
+            "isVisible": 0,
+            "isHistorized": 0,
+            "configuration": {
+                "class": 50,
+                "endpoint": 5,
+                "property": "value-66561"
+            },
+            "subtype": "numeric",
+            "unite": "V"
+        },
+        {
+            "name": "Pince 3 Courant",
+            "type": "info",
+            "isVisible": 0,
+            "isHistorized": 0,
+            "configuration": {
+                "class": 50,
+                "endpoint": 5,
+                "property": "value-66817"
+            },
+            "subtype": "numeric",
+            "unite": "A"
+        },
+        {
+            "name": "Pince 3 Facteur de puissance",
+            "type": "info",
+            "isVisible": 0,
+            "isHistorized": 0,
+            "configuration": {
+                "class": 50,
+                "endpoint": 5,
+                "property": "value-67073"
+            },
+            "subtype": "numeric",
+            "unite": ""
+        },
+        {
+            "name": "Pince 3 Puissance produite",
+            "type": "info",
+            "isVisible": 1,
+            "isHistorized": 1,
+            "configuration": {
+                "class": 50,
+                "endpoint": 6,
+                "property": "value-66050"
+            },
+            "subtype": "numeric",
+            "unite": "W",
+            "display": {
+                "generic_type": "POWER"
+            }
+        },
+        {
+            "name": "Pince 3 Energie produite",
+            "type": "info",
+            "isVisible": 1,
+            "isHistorized": 0,
+            "configuration": {
+                "class": 50,
+                "endpoint": 6,
+                "property": "value-65538"
+            },
+            "subtype": "numeric",
+            "unite": "kWh",
+            "template": {
+                "dashboard": "tile"
+            }
+        }
+    ]
+}
