@@ -4,6 +4,21 @@
 >
 >Si no hay información sobre la actualización, es porque esta se refiere únicamente a cambios en la documentación, la traducción o el texto.
 
+# 14/12/2026
+
+- Corrección: la dirección de difusión Z-Wave Long Range (4095) ya no se sincroniza como un dispositivo fantasma (cualquier dispositivo 4095 ya creado debe eliminarse manualmente).
+
+**Nuevas configuraciones**
+
+- Incorporación de la configuración *Aeotec Z-Stick 10 Pro (ZWA060)* (controlador)
+- Incorporación de la configuración *Zooz ZST39 Serie 800 de largo alcance* (controlador)
+- Se han añadido las configuraciones *Aeotec Home Energy Meter 8 (ZWA046)* y *Aeotec Range Extender 7 (ZW189, variante para EE. UU.)*
+
+**Modificaciones de configuración**
+
+- Se ha añadido la imagen de la variante *Neo Coolcam Door Sensor (NAS-DS01Z v2)*
+- Sustitución del icono genérico del *Z-Stick Gen5/Gen5+ (ZW090)* por la foto del producto
+
 # 11/12/2026
 
 - Corrección de la configuración del *Shelly Qubino Wave Door/Window (QNDW-002C)*: comando «Puerta» basado en `Door state` (fiable)
