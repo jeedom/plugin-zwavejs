@@ -1,0 +1,13 @@
+{
+    "name": "Z-Stick 10 Pro (ZWA060)",
+    "type": "Contrôleur",
+    "remark": "",
+    "versions": {
+        "4": [
+            "60"
+        ]
+    },
+    "properties": {
+        "Controller": {}
+    }
+}
