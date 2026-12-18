@@ -15,6 +15,11 @@
 * You should have received a copy of the GNU General Public License
 * along with Jeedom. If not, see <http://www.gnu.org/licenses/>.
 */
+if (php_sapi_name() != 'cli') {
+	http_response_code(403);
+	die();
+}
+
 declare (ticks = 1);
 
 global $SIG;
