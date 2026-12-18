@@ -2290,10 +2290,10 @@ class zwavejs extends eqLogic {
 				$source = $refresh['refresh::source'];
 				if (strpos(str_replace('/', '-', $_path) . '-' . $_value, $source) !== false) {
 					log::add(__CLASS__, 'debug', '[' . __FUNCTION__ . '] Found refresh');
-					$cmd = 'php ' . dirname(__FILE__) . '/../../core/php/refresher.php id=' . $this->getId();
-					$cmd .= ' target=' . $refresh['refresh::target'] . '';
-					$cmd .= ' sleep=' . $refresh['refresh::sleep'] . '';
-					$cmd .= ' number=' . $refresh['refresh::number'] . '';
+					$cmd = 'php ' . escapeshellarg(dirname(__FILE__) . '/../../core/php/refresher.php') . ' ' . escapeshellarg('id=' . $this->getId());
+					$cmd .= ' ' . escapeshellarg('target=' . $refresh['refresh::target']);
+					$cmd .= ' ' . escapeshellarg('sleep=' . floatval($refresh['refresh::sleep']));
+					$cmd .= ' ' . escapeshellarg('number=' . intval($refresh['refresh::number']));
 					$cmd .= ' >> ' . log::getPathToLog('zwavejs') . ' 2>&1 &';
 					log::add(__CLASS__, 'debug', '[' . __FUNCTION__ . '] ' . $cmd);
 					shell_exec($cmd);
