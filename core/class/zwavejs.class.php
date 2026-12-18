@@ -232,6 +232,8 @@ class zwavejs extends eqLogic {
 		$settings['gateway']['logToFile'] = false;
 
 		file_put_contents($file, json_encode($settings, JSON_FORCE_OBJECT));
+		// Contains the security keys and the MQTT credentials
+		chmod($file, 0600);
 	}
 
 	public static function addFileEvent($_file, $_data) {
@@ -376,11 +378,11 @@ class zwavejs extends eqLogic {
 		$zwavejs_path = realpath(dirname(__FILE__) . '/../../resources/zwave-js-ui');
 		$data_path = dirname(__FILE__) . '/../../data/store';
 		if (!is_dir($data_path)) {
-			mkdir($data_path, 0777, true);
+			mkdir($data_path, 0750, true);
 		}
 		$backup_path = dirname(__FILE__) . '/../../data/store/backups/nvm';
 		if (!is_dir($backup_path)) {
-			mkdir($backup_path, 0777, true);
+			mkdir($backup_path, 0750, true);
 		}
 		$cmd = "chown -R www-data:www-data " . dirname(__FILE__) . '/../../data/store/backups';
 		exec(system::getCmdSudo() . $cmd . ' >> ' . log::getPathToLog('zwavejsd') . ' 2>&1 &');
@@ -396,11 +398,9 @@ class zwavejs extends eqLogic {
 		chdir($zwavejs_path);
 		$cmd = '';
 		$cmd .= 'STORE_DIR=' . $data_path;
-		$cmd .= ' KEY_S0_Legacy=' . config::byKey('s0key', __CLASS__);
-		$cmd .= ' KEY_S2_Unauthenticated=' . config::byKey('s2key_unauth', __CLASS__);
-		$cmd .= ' KEY_S2_Authenticated=' . config::byKey('s2key_auth', __CLASS__);
-		$cmd .= ' KEY_S2_AccessControl=' . config::byKey('s2key_access', __CLASS__);
-		$cmd .= ' SESSION_SECRET=' . 'jeedomSession';
+		// Security keys are read by Z-Wave JS UI from settings.json (see configureSettings):
+		// never put them on the command line (readable through ps) nor in the log.
+		// No SESSION_SECRET: Z-Wave JS UI generates a random one, persisted in store/.session-secret.
 		$cmd .= ' npm start';
 		log::add(__CLASS__, 'info', __('Démarrage du démon ZwaveJS', __FILE__) . ' : ' . $cmd);
 		exec(system::getCmdSudo() . $cmd . ' >> ' . log::getPathToLog('zwavejsd') . ' 2>&1 &');
