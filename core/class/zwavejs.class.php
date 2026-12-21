@@ -352,6 +352,16 @@ class zwavejs extends eqLogic {
 		return $return;
 	}
 
+	public static function health() {
+		$ready = config::byKey('driverStatus', __CLASS__, 0) == 1;
+		return array(array(
+			'test' => __('Driver Z-Wave', __FILE__),
+			'result' => $ready ? __('Initialisé', __FILE__) : __('Non initialisé', __FILE__),
+			'state' => $ready,
+			'advice' => __('Si le démarrage ne se termine pas, vérifier le contrôleur USB et les logs du démon Z-Wave.', __FILE__)
+		));
+	}
+
 	public static function isRunning() {
 		if (config::byKey('zwavejs::mode', 'zwavejs') == 'distant') {
 			return true;
