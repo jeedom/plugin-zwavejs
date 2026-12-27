@@ -567,6 +567,10 @@ class zwavejs extends eqLogic {
 				if (isset($value['success']) && !$value['success']) {
 					event::add('zwavejs::restoreNVM', array('message' => $value['message']));
 				}
+			} else if (in_array($key, array('rebuildNodeRoutes', 'beginRebuildingRoutes', 'stopRebuildingRoutes'))) {
+				if (isset($value['success']) && !$value['success']) {
+					log::add(__CLASS__, 'warning', '[' . __FUNCTION__ . '] ' . __("Échec de l'action", __FILE__) . ' ' . $key . ' : ' . (isset($value['message']) ? $value['message'] : ''));
+				}
 			} else if ($key == 'getInfo') {
 				self::addFileEvent('getInfo', $value['result']);
 				if (isset($value['result']['controllerId'])) {
@@ -955,6 +959,15 @@ class zwavejs extends eqLogic {
 	}
 
 	public static function publishMqttApi($_api_name, $_args = array()) {
+		// Z-Wave JS UI 9.0.0 renamed the "heal" APIs to "rebuild routes" : keep the old names working (existing commands, scenarios)
+		$renamedApis = array(
+			'healNode' => 'rebuildNodeRoutes',
+			'beginHealingNetwork' => 'beginRebuildingRoutes',
+			'stopHealingNetwork' => 'stopRebuildingRoutes'
+		);
+		if (isset($renamedApis[$_api_name])) {
+			$_api_name = $renamedApis[$_api_name];
+		}
 		// log::add(__CLASS__, 'debug', '[' . __FUNCTION__ . '] ' . 'Publication Mqtt Api ' . $_api_name . ' ' . json_encode($_args));
 		mqtt2::publish(config::byKey('prefix', __CLASS__, 'zwave') . '/_CLIENTS/ZWAVE_GATEWAY-Jeedom/api/' . $_api_name . '/set', $_args);
 	}
@@ -2195,7 +2208,7 @@ class zwavejs extends eqLogic {
 		$healNode->setSubType('other');
 		$healNode->setConfiguration('class', 0);
 		$healNode->setConfiguration('endpoint', 0);
-		$healNode->setConfiguration('property', 'healNode');
+		$healNode->setConfiguration('property', 'rebuildNodeRoutes');
 		$healNode->setEqLogic_id($this->getId());
 		$healNode->save();
 
