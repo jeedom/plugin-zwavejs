@@ -2208,7 +2208,7 @@ class zwavejs extends eqLogic {
 		$healNode->setSubType('other');
 		$healNode->setConfiguration('class', 0);
 		$healNode->setConfiguration('endpoint', 0);
-		$healNode->setConfiguration('property', 'rebuildNodeRoutes');
+		$healNode->setConfiguration('property', 'healNode');
 		$healNode->setEqLogic_id($this->getId());
 		$healNode->save();
 
