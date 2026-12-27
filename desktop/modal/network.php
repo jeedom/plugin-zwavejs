@@ -285,11 +285,11 @@ if (!isConnect('admin')) {
 								<td>{{Demande au contrôleur les voisins de tous les nœuds y compris lui-même. Cette procédure coupe les transmissions radio le temps d'être effectuée.}}</td>
 							</tr>
 							<tr>
-								<td><a data-action="beginHealingNetwork" class="btn btn-warning controller_action"><i class="fas fa-first-aid"></i> {{Lancer un soin du réseau}}</a></td>
+								<td><a data-action="beginRebuildingRoutes" class="btn btn-warning controller_action"><i class="fas fa-first-aid"></i> {{Lancer un soin du réseau}}</a></td>
 								<td>{{Cette procédure lance un soin du réseau et sera longue. Elle n'est généralement pas utile.}}</td>
 							</tr>
 							<tr>
-								<td><a data-action="stopHealingNetwork" class="btn btn-danger controller_action"><i class="fas fa-stop"></i> {{Arrêter un soin du réseau}}</a></td>
+								<td><a data-action="stopRebuildingRoutes" class="btn btn-danger controller_action"><i class="fas fa-stop"></i> {{Arrêter un soin du réseau}}</a></td>
 								<td>{{Arrête un soin du réseau en cours.}}</td>
 							</tr>
 							<tr>

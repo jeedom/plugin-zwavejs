@@ -127,7 +127,7 @@ include_file('3rdparty', 'jsonTree/jsonTree', 'js', 'zwavejs');
 							<td>{{Fait un ping du nœud.}}</td>
 						</tr>
 						<tr>
-							<td><a data-action="healNode" class="btn btn-success nodeAction"><i class="fas fa-medkit"></i> {{Soigner le nœud}}</a></td>
+							<td><a data-action="rebuildNodeRoutes" class="btn btn-success nodeAction"><i class="fas fa-medkit"></i> {{Soigner le nœud}}</a></td>
 							<td>{{Soigner le nœud au sein du réseau.}}</td>
 						</tr>
 						<tr>
