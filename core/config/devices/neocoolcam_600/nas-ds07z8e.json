@@ -1,0 +1,22 @@
+{
+    "name": "Door Sensor",
+    "type": "Ouverture",
+    "comlink": "",
+    "remark": "",
+    "imglink": "shenzen_neo.nas-ds07z8e",
+    "configuration": {
+        "battery_type": "1x3V CR123A"
+    },
+    "versions": {
+        "16": [
+            "2050"
+        ]
+    },
+    "properties": {
+        "Opening": {},
+        "Temperature": {},
+        "Humidity": {},
+        "Tamper": {},
+        "Battery": {}
+    }
+}
