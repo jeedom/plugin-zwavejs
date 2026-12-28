@@ -4,6 +4,12 @@
 >
 >S'il n'y a pas d'information sur la mise à jour, c'est que celle-ci concerne uniquement de la mise à jour de documentation, de traduction ou de texte.
 
+# 28/12/2026
+
+**Ajouts de Configurations**
+
+- Ajout de la configuration *Neo Coolcam Door Sensor (NAS-DS07Z8E)*
+
 # 14/12/2026
 
 - Correction : l'adresse de diffusion Z-Wave Long Range (4095) n'est plus synchronisée comme un équipement fantôme (un équipement 4095 déjà créé est à supprimer manuellement)
